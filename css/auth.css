@@ -18,7 +18,10 @@
   overflow: hidden;
 }
 
-.auth-promo__content { position: relative; z-index: 1; }
+.auth-promo__content { 
+  position: relative; 
+  z-index: 1; 
+}
 
 .auth-promo__logo {
   font-family: var(--font-display);
