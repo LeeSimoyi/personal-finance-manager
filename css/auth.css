@@ -13,10 +13,7 @@
   flex-direction: column;
   justify-content: space-between;
   padding: var(--space-7);
-  background:
-    radial-gradient(ellipse 65% 55% at 22% 18%, rgba(189,247,92,0.16) 0%, transparent 65%),
-    radial-gradient(ellipse 55% 65% at 85% 85%, rgba(91,110,245,0.14) 0%, transparent 65%),
-    linear-gradient(160deg, var(--navy-800) 0%, var(--navy-900) 100%);
+  background:radial-gradient(ellipse 65% 55% at 22% 18%, rgba(189,247,92,0.16) 0%, transparent 65%),radial-gradient(ellipse 55% 65% at 85% 85%, rgba(91,110,245,0.14) 0%, transparent 65%),linear-gradient(160deg, var(--navy-800) 0%, var(--navy-900) 100%);
   position: relative;
   overflow: hidden;
 }
