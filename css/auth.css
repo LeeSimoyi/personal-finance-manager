@@ -110,7 +110,10 @@
   align-items: center;
   gap: var(--space-2);
 }
-.auth-card__title { font-size: var(--fs-xl); margin-bottom: var(--space-2); }
+.auth-card__title { 
+  font-size: var(--fs-xl); 
+  margin-bottom: var(--space-2);
+}
 .auth-card__sub { color: var(--ink-soft); font-size: var(--fs-sm); }
 
 .auth-card__footer {
