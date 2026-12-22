@@ -42,7 +42,10 @@
   margin-bottom: var(--space-5);
   max-width: 22ch;
 }
-.auth-promo__headline em { color: var(--lime); font-style: normal; }
+.auth-promo__headline em { 
+  color: var(--lime); 
+  font-style: normal;
+}
 
 .auth-promo__feats { 
   list-style: none; 
