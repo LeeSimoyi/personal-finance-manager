@@ -56,8 +56,11 @@
   gap: var(--space-3);
 }
 .auth-promo__feats li {
-  display: flex; align-items: center; gap: var(--space-3);
-  font-size: var(--fs-sm); color: rgba(255,255,255,0.72);
+  display: flex; 
+  align-items: center; 
+  gap: var(--space-3);
+  font-size: var(--fs-sm);
+  color: rgba(255,255,255,0.72);
 }
 .auth-promo__feats li .feat-icon {
   flex-shrink: 0;
