@@ -128,9 +128,12 @@
 .auth-card__footer a { color: var(--info); font-weight: 600; text-decoration: underline; }
 
 .auth-divider {
-  display: flex; align-items: center; gap: var(--space-3);
+  display: flex; 
+  align-items: center; 
+  gap: var(--space-3);
   margin: var(--space-4) 0;
-  color: var(--ink-faint); font-size: var(--fs-xs);
+  color: var(--ink-faint); 
+  font-size: var(--fs-xs);
 }
 .auth-divider::before, .auth-divider::after {
   content: ""; flex: 1; height: 1px; background: var(--border);
