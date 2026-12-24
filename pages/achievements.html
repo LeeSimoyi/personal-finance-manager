@@ -50,10 +50,16 @@
 
     .ach-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--space-4); }
     .ach-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
-      padding: var(--space-5); display: flex; gap: var(--space-4); align-items: flex-start;
+      background: var(--surface); 
+      border: 1px solid var(--border); 
+      border-radius: var(--radius-lg);
+      padding: var(--space-5); 
+      display: flex; 
+      gap: var(--space-4); 
+      align-items: flex-start;
       transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition);
-      position: relative; overflow: hidden;
+      position: relative; 
+      overflow: hidden;
     }
     .ach-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
     .ach-card.is-unlocked { border-color: rgba(189,247,92,0.3); }
