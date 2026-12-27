@@ -170,10 +170,15 @@
 
 /* demo code box */
 .demo-code {
-  background: var(--info-bg); border: 1px solid var(--info);
-  border-radius: var(--radius-md); padding: var(--space-3) var(--space-4);
-  font-size: var(--fs-xs); color: var(--info); text-align: center;
-  margin-top: var(--space-3); letter-spacing: 0.06em;
+  background: var(--info-bg); 
+  border: 1px solid var(--info);
+  border-radius: var(--radius-md); 
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--fs-xs); 
+  color: var(--info); 
+  text-align: center;
+  margin-top: var(--space-3);
+  letter-spacing: 0.06em;
 }
 
 /* password visibility toggle */
