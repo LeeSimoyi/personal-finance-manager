@@ -156,7 +156,9 @@
   margin-bottom: var(--space-1);
 }
 .pw-strength__fill {
-  height: 100%; width: 0%; border-radius: var(--radius-pill);
+  height: 100%; 
+  width: 0%; 
+  border-radius: var(--radius-pill);
   transition: width 300ms ease, background 300ms ease;
 }
 .pw-strength__label { font-size: var(--fs-2xs); color: var(--ink-faint); }
