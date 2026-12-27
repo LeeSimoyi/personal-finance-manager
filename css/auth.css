@@ -140,7 +140,10 @@
   font-size: var(--fs-xs);
 }
 .auth-divider::before, .auth-divider::after {
-  content: ""; flex: 1; height: 1px; background: var(--border);
+  content: ""; 
+  flex: 1;
+  height: 1px; 
+  background: var(--border);
 }
 
 /* strength meter */
