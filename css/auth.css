@@ -125,7 +125,11 @@
   font-size: var(--fs-sm);
   color: var(--ink-soft);
 }
-.auth-card__footer a { color: var(--info); font-weight: 600; text-decoration: underline; }
+.auth-card__footer a { 
+   color: var(--info); 
+   font-weight: 600; 
+   text-decoration: underline;
+}
 
 .auth-divider {
   display: flex; 
