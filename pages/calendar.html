@@ -53,7 +53,15 @@
       grid-template-columns:repeat(7,1fr);
       gap:4px;
     }
-    .cal-day-label { text-align:center; font-size:var(--fs-2xs); font-weight:700; text-transform:uppercase; color:var(--ink-faint); padding:var(--space-2) 0; letter-spacing:.06em; }
+    .cal-day-label { 
+      text-align:center; 
+      font-size:var(--fs-2xs);
+      font-weight:700; 
+      text-transform:uppercase; 
+      color:var(--ink-faint); 
+      padding:var(--space-2) 0;
+      letter-spacing:.06em;
+    }
     .cal-day { min-height:88px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-sm); padding:6px; cursor:pointer; transition:border-color var(--transition),box-shadow var(--transition); position:relative; }
     .cal-day:hover { border-color:var(--accent); box-shadow:var(--shadow-sm); }
     .cal-day.is-today { border-color:var(--accent-strong); background:var(--positive-bg); }
