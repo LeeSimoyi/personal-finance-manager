@@ -62,7 +62,12 @@
       padding:var(--space-2) 0;
       letter-spacing:.06em;
     }
-    .cal-day { min-height:88px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-sm); padding:6px; cursor:pointer; transition:border-color var(--transition),box-shadow var(--transition); position:relative; }
+    .cal-day { 
+      min-height:88px;
+      background:var(--surface); 
+      border:1px solid var(--border);
+      border-radius:var(--radius-sm);
+      padding:6px; cursor:pointer; transition:border-color var(--transition),box-shadow var(--transition); position:relative; }
     .cal-day:hover { border-color:var(--accent); box-shadow:var(--shadow-sm); }
     .cal-day.is-today { border-color:var(--accent-strong); background:var(--positive-bg); }
     .cal-day.is-today .cal-day__num { background:var(--accent); color:var(--accent-ink); width:22px; height:22px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:var(--fs-xs); }
